@@ -1,0 +1,7 @@
+{
+  "name": "6.3 Sistema completo Sistema Mãe de Pet",
+  "description": "A comprehensive management system for pet shops, including client and pet registration, service history, financial tracking, inventory management, and receipt generation. Features AI-powered assistants for generating pet care tips and product descriptions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
